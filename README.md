@@ -1,10 +1,10 @@
 # Hi, I'm Sanika Parate! 👋
 
-### 📊 Data Analyst | Business Analytics | Data Visualization
+### Data Analyst | Business Analytics | Data Visualization
 
 Passionate about transforming data into meaningful insights through analysis, visualization, and problem-solving.
 
-### 💻 Tech Stack & Skills
+### Tech Stack & Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -17,15 +17,15 @@ Passionate about transforming data into meaningful insights through analysis, vi
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### 🚀 Featured Projects
+### Featured Projects
 
 - **[Delivery Performance Dashboard](https://delivery-performance-frontend.vercel.app/)** – Interactive dashboard analyzing 25,000 delivery records.
 - **Loan Default Risk Dashboard** – Analyzing loan patterns and financial risk using Power BI.
 
-### 🌱 Currently
+### Currently
 Building real-world analytics projects and improving my data analysis skills.
 
-### 📫 Connect With Me
+### Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
 ---
