@@ -24,11 +24,14 @@ I’m especially interested in business reporting, forecasting, and practical us
 
 | Area | Tools and methods |
 | --- | --- |
-| Data analysis and databases | Python, SQL, PostgreSQL, Pandas, NumPy, Jupyter, exploratory data analysis, statistical analysis, data validation |
+| Data analysis and databases | Python, SQL, PostgreSQL, Pandas, NumPy, Jupyter, Psycopg, data cleaning, validation, deduplication, exploratory analysis, statistical analysis |
 | Dashboards and reporting | Excel, Power BI, Tableau, Matplotlib, Seaborn, Plotly, Streamlit |
 | Machine learning and explainability | Scikit-learn, XGBoost, Isolation Forest, Gradient Boosting, Ridge Regression, SHAP |
 | Generative AI and LLMs | Ollama, Llama 3.2, Gemini API, data-grounded assistants |
-| APIs, automation, and development | FastAPI, REST APIs, Prefect, APScheduler, Gmail API, ReportLab, React, Vite, Docker, Git, GitHub |
+| Forecast and risk analytics | MAE, RMSE, forecast bias, anomaly detection, financial reconciliation, risk classification, model drift monitoring |
+| Data sources | Open-Meteo, OpenWeatherMap, ERA5, CAMS, Climate TRACE |
+| APIs and automation | FastAPI, Requests, REST APIs, Prefect, APScheduler, Gmail API, OAuth 2.0, ReportLab |
+| Development and deployment | React, Vite, Docker, Docker Compose, Git, GitHub, Neon, Streamlit Community Cloud, Cloudflare Workers |
 
 ## Certifications
 
