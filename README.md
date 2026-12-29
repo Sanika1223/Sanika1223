@@ -19,7 +19,16 @@ I’m especially interested in business reporting, forecasting, and practical us
 <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/scikitlearn.svg" alt="Scikit-learn" title="Scikit-learn" width="34" height="34">&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="34" height="34">
 
-Python · SQL · PostgreSQL · Excel · Power BI · Pandas · Streamlit · Scikit-learn · Git
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="34" height="34">&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" width="34" height="34">
+
+| Area | Tools and methods |
+| --- | --- |
+| Data analysis and databases | Python, SQL, PostgreSQL, Pandas, NumPy, Jupyter, exploratory data analysis, statistical analysis, data validation |
+| Dashboards and reporting | Excel, Power BI, Tableau, Matplotlib, Seaborn, Plotly, Streamlit |
+| Machine learning and explainability | Scikit-learn, XGBoost, Isolation Forest, Gradient Boosting, Ridge Regression, SHAP |
+| Generative AI and LLMs | Ollama, Llama 3.2, Gemini API, data-grounded assistants |
+| APIs, automation, and development | FastAPI, REST APIs, Prefect, APScheduler, Gmail API, ReportLab, React, Vite, Docker, Git, GitHub |
 
 ## Certifications
 
